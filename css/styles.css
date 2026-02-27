@@ -1,0 +1,131 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f1ea;
+  color: #333;
+}
+
+/* NAVBAR */
+.custom-navbar {
+  background: rgba(0,0,0,0.85);
+  padding: 15px 0;
+  backdrop-filter: blur(6px);
+}
+
+.custom-navbar .navbar-brand {
+  color: #d4af37;
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+.custom-navbar .nav-link {
+  color: white;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #d4af37;
+}
+
+/* HERO */
+.hero-img {
+  height: 100vh;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+.custom-caption {
+  bottom: 30%;
+  animation: fadeUp 1.5s ease;
+}
+
+.custom-caption h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.custom-caption p {
+  font-size: 1.2rem;
+}
+
+/* TITULOS */
+.section-title h2 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.section-title p {
+  color: #777;
+}
+
+/* CARDS */
+.tour-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.4s;
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+.tour-card img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.tour-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.animate-card.show {
+  opacity: 1;
+  transform: translateY(0);
+  transition: 0.8s ease;
+}
+
+/* FOOTER */
+.footer {
+  background: #111;
+  color: white;
+}
+
+/* ANIMACIONES */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero-img {
+    height: 70vh;
+  }
+  .custom-caption h1 {
+    font-size: 2rem;
+  }
+}
+
+/* HERO PAISES */
+.paises-hero {
+  height: 60vh;
+  background: #d4af37; 
+  background-size: cover;
+  background-position: center;
+  color: black;
+}
+.paises-hero p {
+  color: #000;
+}
+
+.paises-hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
